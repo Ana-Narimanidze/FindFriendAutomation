@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="burgerMenuButton" type="id" />
+    <item name="friendsButton" type="id" />
+    <item name="uiElementsOption" type="id" />
+    <item name="chatTitle" type="id" />
+    <item name="messageInput" type="id" />
+    <item name="sendButton" type="id" />
+    <item name="sentMessage" type="id" />
+    <item name="uiElementsTitle" type="id" />
+    <item name="enableButtonCheckbox" type="id" />
+    <item name="clickableButtonCheckbox" type="id" />
+    <item name="simpleButton" type="id" />
+</resources>
